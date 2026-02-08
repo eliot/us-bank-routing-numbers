@@ -1,0 +1,106 @@
+number,bank,state,type
+021000021,Chase,"New York, New Jersey, Connecticut",both
+044000037,Chase,Ohio,ach
+065400137,Chase,Florida,ach
+071000013,Chase,Illinois,ach
+083000137,Chase,Kentucky,ach
+101100045,Chase,"Louisiana, Oklahoma",ach
+111000614,Chase,Texas,ach
+267084131,Chase,Florida (credit card/auto loans),ach
+322271627,Chase,California,ach
+325070760,Chase,"Washington, Oregon, Idaho",ach
+028000024,Chase,National,wire
+026009593,Bank of America,New York,both
+011000138,Bank of America,Connecticut,ach
+051000017,Bank of America,"Virginia, Washington DC",ach
+053000196,Bank of America,North Carolina,ach
+063100277,Bank of America,Florida,ach
+071000505,Bank of America,Illinois,ach
+081000032,Bank of America,Missouri,ach
+111000025,Bank of America,Texas,ach
+121000358,Bank of America,California,ach
+125000024,Bank of America,"Oregon, Washington",ach
+121000248,Wells Fargo,National (primary),both
+021200025,Wells Fargo,New York,ach
+031000503,Wells Fargo,Pennsylvania,ach
+053000219,Wells Fargo,North Carolina,ach
+062000080,Wells Fargo,Georgia,ach
+063107513,Wells Fargo,Florida,ach
+071101307,Wells Fargo,Illinois,ach
+091000019,Wells Fargo,Minnesota,ach
+102000076,Wells Fargo,Colorado,ach
+111900659,Wells Fargo,Texas,ach
+121042882,Wells Fargo,National,wire
+021000089,Citi,Northeast,both
+021272655,Citi,Connecticut,ach
+071006486,Citi,Illinois,ach
+113193532,Citi,Texas,ach
+321171184,Citi,Northern California,ach
+322271724,Citi,Southern California,ach
+042100175,U.S. Bank,Ohio,ach
+064000059,U.S. Bank,Tennessee,ach
+073000545,U.S. Bank,Iowa,ach
+091000022,U.S. Bank,Minnesota,both
+104000029,U.S. Bank,Nebraska,ach
+122105155,U.S. Bank,California,ach
+123000220,U.S. Bank,Oregon,ach
+031100089,PNC,"Pennsylvania, New Jersey",ach
+041000124,PNC,Ohio,ach
+043000096,PNC,Pittsburgh,ach
+054000030,PNC,"Washington DC, Virginia",ach
+071921891,PNC,Illinois,ach
+083000108,PNC,Kentucky,ach
+043002900,PNC,National,wire
+051405515,Capital One,National,ach
+056073502,Capital One,"Maryland, Virginia, DC",ach
+065000090,Capital One,Louisiana,ach
+056073612,Capital One,National,wire
+031101266,TD Bank,"Connecticut, New York",ach
+036001808,TD Bank,"Pennsylvania, New Jersey",ach
+011103093,TD Bank,Maine,ach
+054001725,TD Bank,"Maryland, Washington DC",ach
+211274450,TD Bank,Massachusetts,ach
+031101266,TD Bank,National,wire
+053101121,Truist,North Carolina,ach
+055002707,Truist,Maryland,ach
+061000104,Truist,Georgia,ach
+063104668,Truist,Florida,ach
+051404260,Truist,Virginia,ach
+053101121,Truist,National,wire
+011500120,Citizens Bank,Rhode Island,ach
+021313103,Citizens Bank,New York,ach
+036076150,Citizens Bank,Pennsylvania,ach
+211170101,Citizens Bank,Massachusetts,ach
+241070417,Citizens Bank,Ohio,ach
+011500120,Citizens Bank,National,wire
+042000314,Fifth Third,Ohio,both
+042200087,Fifth Third,Kentucky,ach
+061101375,Fifth Third,Georgia,ach
+063109935,Fifth Third,Florida,ach
+071923909,Fifth Third,Illinois,ach
+124003116,Ally Bank,National,ach
+124002971,Ally Bank,National,wire
+041001039,KeyBank,Ohio,both
+021300077,KeyBank,New York,ach
+307070267,KeyBank,"Colorado, Oregon, Washington, Idaho",ach
+044000024,Huntington,"Ohio, Michigan",both
+072000325,Huntington,Michigan,ach
+044115090,Huntington,West Virginia,ach
+062005690,Regions,Alabama,both
+064000017,Regions,Tennessee,ach
+065403626,Regions,Florida,ach
+082000549,Regions,Arkansas,ach
+111901014,Regions,Texas,ach
+053012029,Regions,South Carolina,ach
+022000046,M&T Bank,New York,both
+031100209,M&T Bank,Pennsylvania,ach
+052000113,M&T Bank,Maryland,ach
+021302648,M&T Bank,New Jersey,ach
+031100649,Discover,National,both
+124085066,American Express,National,both
+256074974,Navy Federal,National,both
+314074269,USAA,National,both
+101205681,Fidelity,National,both
+121202211,Charles Schwab,National,both
+011401533,Interactive Brokers,National,both
+021033205,Vanguard,National,both
